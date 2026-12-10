@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS Ω",
+  "description": "Autonomous Intelligence & Neural Research Platform with modular cognitive, memory, training, prediction, strategy, and API foundry engines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

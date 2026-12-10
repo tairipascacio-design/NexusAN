@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEXUS Ω</string>
+    <string name="app_subtitle">NEURAL COMMAND · Plataforma Autónoma</string>
+    <string name="nav_command">Command</string>
+    <string name="nav_core">Core</string>
+    <string name="nav_memory">Memory</string>
+    <string name="nav_labs">Labs</string>
+    <string name="nav_system">System</string>
+    <string name="cd_open_drawer">Abrir panel de módulos</string>
+    <string name="cd_command_palette">Abrir comando rápido</string>
+    <string name="cd_sync_telemetry">Sincronizar telemetría</string>
+    <string name="cd_nexus_logo">Emblema NEXUS Omega</string>
+    <string name="cd_close_dialog">Cerrar</string>
+    <string name="cd_delete_item">Eliminar registro</string>
+    <string name="cd_copy_key">Copiar clave</string>
+</resources>
